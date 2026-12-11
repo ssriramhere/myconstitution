@@ -63,7 +63,7 @@ for pno in range(FIRST - 1, LAST):
             textual = [s for s in sp if s["text"].strip() and not is_sym(s)]
             small = sum(len(s["text"].strip()) for s in textual if s["size"] < 12.8)
             large = sum(len(s["text"].strip()) for s in textual if s["size"] >= 12.8)
-            if textual and small > large and y0 > 300 and (x0 < 110 or large == 0):
+            if textual and small > large and y0 > 300 and (x0 < 110 or large <= 2):
                 notes.append((x0, y0, "".join(symtxt(s["text"]) + " " if is_sym(s) else s["text"] for s in sp).strip()))
                 continue
             parts = []
