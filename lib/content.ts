@@ -4,6 +4,7 @@ import findingsData from "@/content/findings.json";
 import reasonData from "@/content/reason.json";
 import ontologyData from "@/content/ontology.json";
 import a21 from "@/content/articles/21.json";
+import printedPart3 from "@/data/coi-2026-09-10/partiii.json";
 
 export type ArticleRef = { id: string; title: string; status: string; note?: string };
 export type Group = { name: string; articles: ArticleRef[] };
@@ -110,3 +111,20 @@ export type ReasonExample = {
   example?: string;
 };
 export const reasonExamples = (reasonData as { examples: ReasonExample[] }).examples;
+
+export type PrintedFootnote = { ref: string; printedPage: number; mark: string; pendingAmendment: boolean; text: string | null };
+export type PrintedArticle = {
+  id: string;
+  heading: string | null;
+  omitted: boolean;
+  printedPages: number[];
+  body: string[];
+  indent: number[];
+  italicSpans: string[];
+  footnotes: PrintedFootnote[];
+};
+export const printedSource = (printedPart3 as { source: { title: string; publisher: string; sha256: string } }).source;
+const printed = (printedPart3 as unknown as { articles: PrintedArticle[] }).articles;
+export function printedArticle(id: string): PrintedArticle | undefined {
+  return printed.find((a) => a.id === id);
+}

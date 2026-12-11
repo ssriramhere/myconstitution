@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import Crumb from "@/components/Crumb";
 import DraftBanner from "@/components/DraftBanner";
 import TermLink from "@/components/TermLink";
-import { allArticles, articleDetail, groupOf, findings } from "@/lib/content";
+import { allArticles, articleDetail, groupOf, findings, printedArticle } from "@/lib/content";
+import PrintedText from "@/components/PrintedText";
 
 export function generateStaticParams() {
   return allArticles.map((a) => ({ id: a.id }));
@@ -23,6 +24,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
   const ref = allArticles.find((a) => a.id === id);
   if (!ref) notFound();
   const d = articleDetail(id);
+  const pa = printedArticle(id);
   const own = findings.filter((f) => f.article === id);
 
   return (
@@ -34,10 +36,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
         <h1 style={{ margin: "10px 0 18px", fontSize: "clamp(32px, 5vw, 44px)", lineHeight: 1.15 }}>{ref.title || `Article ${id}`}</h1>
         {ref.status === "omitted" ? (
           <p className="lede">This article is no longer in the Constitution. {ref.note}.</p>
-        ) : d && d.text ? (
-          <blockquote style={{ margin: 0, maxWidth: 860, padding: "18px 22px", borderLeft: "4px solid var(--copper)", background: "var(--paper-3)", fontSize: 20, lineHeight: 1.6 }}>
-            &ldquo;{d.text}&rdquo;
-          </blockquote>
+        ) : pa ? (
+          <PrintedText a={pa} />
         ) : (
           <p className="lede">The text of this article is being extracted from the official PDF of the Constitution.</p>
         )}
