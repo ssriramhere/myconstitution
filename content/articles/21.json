@@ -1,0 +1,131 @@
+{
+ "id": "21",
+ "title": "Protection of life and personal liberty",
+ "part": "III",
+ "group": "Right to freedom",
+ "text": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+ "textSource": "pending re-extraction from the official 2026 PDF",
+ "printedEqualsLaw": true,
+ "amended": "Text unchanged since 1950",
+ "auditFindings": 0,
+ "pages": [
+  42
+ ],
+ "timeline": [
+  {
+   "year": "1950",
+   "case": "A.K. Gopalan",
+   "holding": "\"Procedure established by law\" means any procedure a law lays down."
+  },
+  {
+   "year": "1978",
+   "case": "Maneka Gandhi",
+   "holding": "The procedure must be fair, just and reasonable, read with Articles 14 and 19."
+  },
+  {
+   "year": "1985",
+   "case": "Olga Tellis",
+   "holding": "\"Life\" includes the means of livelihood."
+  },
+  {
+   "year": "2017",
+   "case": "K.S. Puttaswamy",
+   "holding": "Privacy is protected as part of life and personal liberty."
+  }
+ ],
+ "frame": {
+  "covers": "Every person, citizen or not",
+  "coversTerm": "adhikara",
+  "trigger": "The State takes away life or liberty",
+  "rule": "It must not",
+  "ruleTerm": "nisedha",
+  "exception": "Except by procedure established by law",
+  "exceptionTerm": "utsarga-apavada"
+ },
+ "grading": {
+  "question": "What does \"law\" mean in the exception?",
+  "readings": [
+   {
+    "label": "Reading A · Gopalan, 1950",
+    "text": "Any enacted procedure. Rests on the bare words alone.",
+    "ground": "śruti"
+   },
+   {
+    "label": "Reading B · Maneka Gandhi, 1978",
+    "text": "A fair procedure. Reads Part III as one whole.",
+    "ground": "ekavākyatā, prakaraṇa"
+   }
+  ],
+  "result": "Jaimini's order puts express words first, which would favour A. But \"law\" alone does not say which kind of law, so the words do not settle it, and the next grounds decide: read with Articles 14 and 19, B is the stronger reading. This matches where the courts arrived.",
+  "terms": [
+   "six-grounds",
+   "ekavakyata"
+  ]
+ },
+ "debate": {
+  "question": "Should the text say \"due process\" in so many words?",
+  "for": "A citizen reading the text today would not learn the fairness requirement it carries. Writing it in would match the words to the law and guard against a future bench reverting to Gopalan.",
+  "against": "The Constituent Assembly chose these words deliberately. Courts already secure fairness, and new wording would invite fresh litigation over what \"due process\" adds."
+ },
+ "related": [
+  {
+   "id": "12",
+   "label": "defines \"the State\"",
+   "type": "defines"
+  },
+  {
+   "id": "359",
+   "label": "excepts 21 from suspension in an Emergency",
+   "type": "excepts"
+  },
+  {
+   "id": "14",
+   "label": "read together (Maneka Gandhi, 1978)",
+   "type": "interpretive"
+  },
+  {
+   "id": "19",
+   "label": "read together (Maneka Gandhi, 1978)",
+   "type": "interpretive"
+  },
+  {
+   "id": "21A",
+   "label": "inserted beside it, 2002",
+   "type": "adjacent"
+  }
+ ],
+ "reason": [
+  {
+   "id": "livelihood",
+   "situation": "The municipality demolished my pavement shop without notice.",
+   "steps": [
+    [
+     "Claim",
+     "pratijñā",
+     "Article 21 bears on this demolition."
+    ],
+    [
+     "Reason",
+     "hetu",
+     "Courts count livelihood as part of \"life\"."
+    ],
+    [
+     "Precedent",
+     "udāharaṇa",
+     "In Olga Tellis (1985) the Supreme Court held that pavement dwellers must be heard before eviction."
+    ],
+    [
+     "Application",
+     "upanaya",
+     "A public body removed your means of living without notice."
+    ],
+    [
+     "Conclusion",
+     "nigamana",
+     "Article 21 applies. Whether the procedure was fair is for a court to decide."
+    ]
+   ]
+  }
+ ],
+ "reviewed": false
+}

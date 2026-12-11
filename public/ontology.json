@@ -1,0 +1,290 @@
+{
+ "reviewed": false,
+ "layers": [
+  {
+   "id": "sources",
+   "n": "1",
+   "name": "Sources",
+   "sanskrit": "Pramāṇa",
+   "question": "What counts as knowing the law, and how strong each source is.",
+   "terms": [
+    {
+     "slug": "sabda",
+     "devanagari": "शब्द",
+     "iast": "Śabda",
+     "meaning": "Reliable testimony",
+     "use": "The enacted text, amendments, and law declared by the Supreme Court (Art. 141)",
+     "transfer": "Analogical",
+     "source": "Nyāyasūtra 1.1.3"
+    },
+    {
+     "slug": "anumana",
+     "devanagari": "अनुमान",
+     "iast": "Anumāna",
+     "meaning": "Inference through a pervasion",
+     "use": "Applying a clause to a case",
+     "transfer": "Direct",
+     "source": "Nyāyasūtra 1.1.5"
+    },
+    {
+     "slug": "arthapatti",
+     "devanagari": "अर्थापत्ति",
+     "iast": "Arthāpatti",
+     "meaning": "Postulating what must be true",
+     "use": "Rights implied by necessity, such as privacy in Art. 21",
+     "transfer": "Analogical",
+     "source": "Bhāṭṭa Mīmāṃsā"
+    },
+    {
+     "slug": "anupalabdhi",
+     "devanagari": "अनुपलब्धि",
+     "iast": "Anupalabdhi",
+     "meaning": "Knowing an absence",
+     "use": "The Constitution's silence on a point",
+     "transfer": "Analogical",
+     "source": "Bhāṭṭa Mīmāṃsā"
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "n": "2",
+   "name": "Rule",
+   "sanskrit": "Vidhi",
+   "question": "What a clause commands, forbids or permits, and for whom.",
+   "terms": [
+    {
+     "slug": "apurva-vidhi",
+     "devanagari": "अपूर्वविधि",
+     "iast": "Apūrva-vidhi",
+     "meaning": "An injunction that establishes something new",
+     "use": "A clause that creates a right or duty (Art. 21A)",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā"
+    },
+    {
+     "slug": "niyama-vidhi",
+     "devanagari": "नियमविधि",
+     "iast": "Niyama-vidhi",
+     "meaning": "Restricts a goal to one means",
+     "use": "A clause that fixes how something must be done (Art. 21)",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā"
+    },
+    {
+     "slug": "parisankhya-vidhi",
+     "devanagari": "परिसंख्याविधि",
+     "iast": "Parisaṅkhyā-vidhi",
+     "meaning": "Naming one excludes the rest",
+     "use": "Exclusion by enumeration (Art. 19, citizens only)",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā"
+    },
+    {
+     "slug": "nisedha",
+     "devanagari": "निषेध",
+     "iast": "Niṣedha",
+     "meaning": "Prohibition",
+     "use": "\"Shall not\" clauses addressed to the State",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā"
+    },
+    {
+     "slug": "utsarga-apavada",
+     "devanagari": "उत्सर्ग–अपवाद",
+     "iast": "Utsarga–apavāda",
+     "meaning": "General rule and its exception",
+     "use": "Provisos, \"except\", \"subject to\"",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā, Vyākaraṇa"
+    },
+    {
+     "slug": "adhikara",
+     "devanagari": "अधिकार",
+     "iast": "Adhikāra",
+     "meaning": "Who is entitled or obliged",
+     "use": "Rights-holders: \"any person\" or \"all citizens\"",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā"
+    },
+    {
+     "slug": "atidesa",
+     "devanagari": "अतिदेश",
+     "iast": "Atideśa",
+     "meaning": "Carrying rules from a model to a derived case",
+     "use": "Extending a settled reading to a parallel clause",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsāsūtra books 7–8"
+    }
+   ]
+  },
+  {
+   "id": "conflict",
+   "n": "3",
+   "name": "Conflict",
+   "sanskrit": "Bādha and viniyoga",
+   "question": "When two readings or rules collide, which wins.",
+   "terms": [
+    {
+     "slug": "six-grounds",
+     "devanagari": "श्रुति…समाख्या",
+     "iast": "Six grounds",
+     "meaning": "Express words, capacity, sentence, topic, position, name, strongest first",
+     "use": "Ranking competing readings of a clause",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsāsūtra 3.3.14",
+     "citation": {
+      "ref": "Mīmāṃsāsūtra 3.3.14 (Jaimini)",
+      "devanagari": "श्रुतिलिङ्गवाक्यप्रकरणस्थानसमाख्यानां समवाये पारदौर्बल्यमर्थविप्रकर्षात्",
+      "iast": "śruti-liṅga-vākya-prakaraṇa-sthāna-samākhyānāṃ samavāye pāradaurbalyam arthaviprakarṣāt",
+      "translation": "When express statement, indicative power, syntactic connection, context, position and name occur together, each later one is weaker than the earlier, because it stands further from the meaning.",
+      "translator": "[TRANSLATOR]",
+      "commentaries": [
+       "Śabara, Bhāṣya on 3.3.14",
+       "Kumārila, Tantravārttika on 3.3.14"
+      ],
+      "edition": "[EDITION, PAGE]",
+      "originalDomain": "Assigning subsidiary elements to their principal rite (viniyoga)",
+      "transfer": "Both are rules for deciding which part of an authoritative text governs; see the Method essay.",
+      "reviewed": false
+     }
+    },
+    {
+     "slug": "ekavakyata",
+     "devanagari": "एकवाक्यता",
+     "iast": "Ekavākyatā",
+     "meaning": "Clauses read as one sentence",
+     "use": "Reading related articles together (Arts. 14, 19, 21)",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā"
+    },
+    {
+     "slug": "vikalpa",
+     "devanagari": "विकल्प",
+     "iast": "Vikalpa",
+     "meaning": "A genuine option, as a last resort",
+     "use": "Two equal readings: flag for redrafting",
+     "transfer": "Analogical",
+     "source": "Mīmāṃsā"
+    },
+    {
+     "slug": "sruti-smrti-virodha",
+     "devanagari": "श्रुति–स्मृति विरोध",
+     "iast": "Śruti–smṛti virodha",
+     "meaning": "Smṛti that conflicts with śruti is set aside",
+     "use": "Constitution over ordinary law (Art. 13)",
+     "transfer": "Contested",
+     "source": "Mīmāṃsāsūtra 1.3.3"
+    }
+   ]
+  },
+  {
+   "id": "defect",
+   "n": "4",
+   "name": "Defect",
+   "sanskrit": "Hetvābhāsa and tarka",
+   "question": "Where an argument from the text fails.",
+   "terms": [
+    {
+     "slug": "asrayasiddha",
+     "devanagari": "आश्रयासिद्ध",
+     "iast": "Āśrayāsiddha",
+     "meaning": "The subject does not exist",
+     "use": "A reference to a repealed law or missing article",
+     "transfer": "Direct",
+     "source": "Nyāya"
+    },
+    {
+     "slug": "svarupasiddha",
+     "devanagari": "स्वरूपासिद्ध",
+     "iast": "Svarūpāsiddha",
+     "meaning": "The reason is absent from the subject",
+     "use": "A condition that never occurred (never notified)",
+     "transfer": "Direct",
+     "source": "Nyāya"
+    },
+    {
+     "slug": "badhita",
+     "devanagari": "बाधित",
+     "iast": "Bādhita",
+     "meaning": "Overruled by a stronger source",
+     "use": "Words struck down but still printed",
+     "transfer": "Direct",
+     "source": "Nyāyasūtra 1.2.4 (kālātīta)"
+    },
+    {
+     "slug": "satpratipaksa",
+     "devanagari": "सत्प्रतिपक्ष",
+     "iast": "Satpratipakṣa",
+     "meaning": "An equal counter-reason",
+     "use": "Two provisions of equal rank, opposite results",
+     "transfer": "Direct",
+     "source": "Nyāyasūtra 1.2.4 (prakaraṇasama)"
+    },
+    {
+     "slug": "viruddha",
+     "devanagari": "विरुद्ध",
+     "iast": "Viruddha",
+     "meaning": "The reason proves the opposite",
+     "use": "A clause that defeats its own purpose",
+     "transfer": "Direct",
+     "source": "Nyāyasūtra 1.2.4"
+    },
+    {
+     "slug": "anyonyasraya",
+     "devanagari": "अन्योन्याश्रय",
+     "iast": "Anyonyāśraya",
+     "meaning": "Two terms defined through each other",
+     "use": "Circular definitions",
+     "transfer": "Direct",
+     "source": "Tarka"
+    }
+   ]
+  },
+  {
+   "id": "status",
+   "n": "5",
+   "name": "Status and scope",
+   "sanskrit": "Abhāva and avacchedaka",
+   "question": "Whether a provision is in force, and how far a term reaches.",
+   "terms": [
+    {
+     "slug": "pragabhava",
+     "devanagari": "प्रागभाव",
+     "iast": "Prāgabhāva",
+     "meaning": "Absence before a thing comes to be",
+     "use": "Enacted, not yet in force (Art. 21A, 2002–2010)",
+     "transfer": "Direct",
+     "source": "Navya-Nyāya"
+    },
+    {
+     "slug": "pradhvamsabhava",
+     "devanagari": "प्रध्वंसाभाव",
+     "iast": "Pradhvaṃsābhāva",
+     "meaning": "Absence after destruction",
+     "use": "Omitted, repealed or struck down",
+     "transfer": "Direct",
+     "source": "Navya-Nyāya"
+    },
+    {
+     "slug": "atyantabhava",
+     "devanagari": "अत्यन्ताभाव",
+     "iast": "Atyantābhāva",
+     "meaning": "Absolute absence",
+     "use": "Never in the text at all",
+     "transfer": "Direct",
+     "source": "Navya-Nyāya"
+    },
+    {
+     "slug": "avacchedaka",
+     "devanagari": "अवच्छेदक",
+     "iast": "Avacchedaka",
+     "meaning": "The limitor of a term",
+     "use": "\"Only\" in Art. 15",
+     "transfer": "Direct",
+     "source": "Navya-Nyāya"
+    }
+   ]
+  }
+ ]
+}

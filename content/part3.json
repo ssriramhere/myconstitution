@@ -1,0 +1,201 @@
+{
+ "part": "III",
+ "name": "Fundamental Rights",
+ "range": "12–35",
+ "textSource": "pending: to be re-extracted from the official 2026 PDF",
+ "groups": [
+  {
+   "name": "General",
+   "articles": [
+    {
+     "id": "12",
+     "title": "Definition",
+     "status": "in force"
+    },
+    {
+     "id": "13",
+     "title": "Laws inconsistent with or in derogation of the fundamental rights",
+     "status": "in force"
+    }
+   ]
+  },
+  {
+   "name": "Right to equality",
+   "articles": [
+    {
+     "id": "14",
+     "title": "Equality before law",
+     "status": "in force"
+    },
+    {
+     "id": "15",
+     "title": "Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth",
+     "status": "in force"
+    },
+    {
+     "id": "16",
+     "title": "Equality of opportunity in matters of public employment",
+     "status": "in force"
+    },
+    {
+     "id": "17",
+     "title": "Abolition of Untouchability",
+     "status": "in force"
+    },
+    {
+     "id": "18",
+     "title": "Abolition of titles",
+     "status": "in force"
+    }
+   ]
+  },
+  {
+   "name": "Right to freedom",
+   "articles": [
+    {
+     "id": "19",
+     "title": "Protection of certain rights regarding freedom of speech, etc",
+     "status": "in force"
+    },
+    {
+     "id": "20",
+     "title": "Protection in respect of conviction for offences",
+     "status": "in force"
+    },
+    {
+     "id": "21",
+     "title": "Protection of life and personal liberty",
+     "status": "in force"
+    },
+    {
+     "id": "21A",
+     "title": "Right to education",
+     "status": "in force"
+    },
+    {
+     "id": "22",
+     "title": "Protection against arrest and detention in certain cases",
+     "status": "in force"
+    }
+   ]
+  },
+  {
+   "name": "Right against exploitation",
+   "articles": [
+    {
+     "id": "23",
+     "title": "Prohibition of traffic in human beings and forced labour",
+     "status": "in force"
+    },
+    {
+     "id": "24",
+     "title": "Prohibition of employment of children in factories, etc",
+     "status": "in force"
+    }
+   ]
+  },
+  {
+   "name": "Right to freedom of religion",
+   "articles": [
+    {
+     "id": "25",
+     "title": "Freedom of conscience and free profession, practice and propagation of religion",
+     "status": "in force"
+    },
+    {
+     "id": "26",
+     "title": "Freedom to manage religious affairs",
+     "status": "in force"
+    },
+    {
+     "id": "27",
+     "title": "Freedom as to payment of taxes for promotion of any particular religion",
+     "status": "in force"
+    },
+    {
+     "id": "28",
+     "title": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions",
+     "status": "in force"
+    }
+   ]
+  },
+  {
+   "name": "Cultural and educational rights",
+   "articles": [
+    {
+     "id": "29",
+     "title": "Protection of interests of minorities",
+     "status": "in force"
+    },
+    {
+     "id": "30",
+     "title": "Right of minorities to establish and administer educational institutions",
+     "status": "in force"
+    }
+   ]
+  },
+  {
+   "name": "Saving of certain laws",
+   "articles": [
+    {
+     "id": "31",
+     "title": "Compulsory acquisition of property",
+     "status": "omitted",
+     "note": "Omitted by the Constitution (Forty-fourth Amendment) Act, 1978"
+    },
+    {
+     "id": "31A",
+     "title": "Saving of laws providing for acquisition of estates, etc",
+     "status": "in force"
+    },
+    {
+     "id": "31B",
+     "title": "Validation of certain Acts and Regulations",
+     "status": "in force"
+    },
+    {
+     "id": "31C",
+     "title": "Saving of laws giving effect to certain directive principles",
+     "status": "in force"
+    },
+    {
+     "id": "31D",
+     "title": "Saving of laws in respect of anti",
+     "status": "omitted",
+     "note": "Omitted by the Constitution (Forty-third Amendment) Act, 1977"
+    }
+   ]
+  },
+  {
+   "name": "Right to constitutional remedies",
+   "articles": [
+    {
+     "id": "32",
+     "title": "Remedies for enforcement of rights conferred by this Part",
+     "status": "in force"
+    },
+    {
+     "id": "32A",
+     "title": "Constitutional validity of State laws not to be considered in proceedings under article 32",
+     "status": "omitted",
+     "note": "Omitted by the Constitution (Forty-third Amendment) Act, 1977"
+    },
+    {
+     "id": "33",
+     "title": "Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc",
+     "status": "in force"
+    },
+    {
+     "id": "34",
+     "title": "Restriction on rights conferred by this Part while martial law is in force in any area",
+     "status": "in force"
+    },
+    {
+     "id": "35",
+     "title": "Legislation to give effect to the provisions of this Part",
+     "status": "in force"
+    }
+   ]
+  }
+ ]
+}

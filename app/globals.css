@@ -1,0 +1,82 @@
+:root {
+  --paper: #f6f2e9;
+  --paper-2: #fffdf8;
+  --paper-3: #eee8da;
+  --ink: #1d1b16;
+  --ink-2: #4a4538;
+  --ink-3: #5a5446;
+  --rule: #d8d0be;
+  --rule-2: #e2dacb;
+  --navy: #22304f;
+  --navy-dark: #121b30;
+  --copper: #9a6a3a;
+  --copper-dark: #7a4e22;
+  --green: #3f7a3a;
+  --serif: "Noto Serif", Georgia, serif;
+  --deva: "Noto Serif Devanagari", "Noto Serif", serif;
+  --sans: Inter, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font-family: var(--serif); }
+a { color: var(--navy); }
+a:hover { color: var(--navy-dark); }
+h1, h2, h3 { font-weight: 400; }
+
+.tricolour { height: 3px; background: linear-gradient(to right, #e8871e 0 33.3%, var(--paper) 33.3% 66.6%, #138808 66.6% 100%); }
+
+.site-header { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 18px 48px; border-bottom: 1px solid var(--rule); }
+.brand { display: flex; flex-direction: column; gap: 4px; text-decoration: none; }
+.brand-name { font-size: 24px; font-weight: 700; letter-spacing: 0.1em; color: var(--navy); }
+.brand-deva { font-family: var(--deva); font-size: 22px; color: var(--copper); margin-left: 8px; }
+.brand-tag { font-family: var(--sans); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #3e3a31; }
+.nav { display: flex; flex-wrap: wrap; gap: 28px; font-family: var(--sans); font-size: 14px; }
+.nav a { color: var(--ink); text-decoration: none; text-underline-offset: 6px; }
+.nav a[aria-current="page"] { text-decoration: underline; }
+.lang { display: flex; gap: 4px; font-family: var(--sans); }
+.lang button { min-height: 44px; padding: 0 12px; border: 1px solid #c9bfa8; background: transparent; color: #8a8270; font-size: 13px; }
+.lang button[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: #fff; }
+
+.crumb { padding: 14px 48px; border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #3e3a31; }
+.label { font-family: var(--sans); font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--copper); }
+.sans { font-family: var(--sans); }
+.muted { color: var(--ink-3); }
+.lede { font-size: 17px; line-height: 1.65; color: var(--ink-2); max-width: 760px; }
+.section { padding: 32px 48px; }
+.bordered { border-bottom: 1px solid var(--rule); }
+.deva { font-family: var(--deva); color: var(--copper); }
+
+.two-col { display: flex; flex-wrap: wrap; align-items: flex-start; }
+.two-col > .side { flex: 1 1 240px; min-width: 0; padding: 28px 24px 40px 48px; }
+.two-col > .main { flex: 999 1 640px; min-width: 0; padding: 28px 48px 40px; border-left: 1px solid var(--rule); }
+
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: var(--navy); color: #fff; text-decoration: none; font-family: var(--sans); font-size: 14px; border: 0; }
+.btn:hover { color: #fff; background: var(--navy-dark); }
+.btn-outline { background: transparent; color: var(--ink); border: 1px solid #c9bfa8; }
+.btn-outline:hover { background: var(--paper-3); color: var(--ink); }
+
+.term { color: inherit; text-decoration: underline dotted var(--copper); text-underline-offset: 3px; font-style: italic; }
+
+.draft-banner { padding: 8px 48px; background: #f2e7d8; color: var(--copper-dark); font-family: var(--sans); font-size: 12px; }
+
+.site-footer { padding: 18px 48px; border-top: 1px solid var(--rule); text-align: center; font-family: var(--sans); font-size: 12px; color: var(--ink-3); }
+
+.grid-auto { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { border: 1px solid var(--rule); padding: 22px 20px; background: #fbf8f1; }
+.row { border-bottom: 1px solid var(--rule-2); }
+
+.mark-rule { border-bottom: 2px solid var(--navy); }
+.mark-exception { border-bottom: 2px dotted var(--copper); }
+
+.qsection { padding: 28px 48px 32px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 700px) {
+  .site-header, .crumb, .section, .site-footer, .draft-banner { padding-left: 20px; padding-right: 20px; }
+  .two-col > .side { padding: 20px; }
+  .two-col > .main { padding: 20px; border-left: 0; }
+  .hide-sm { display: none; }
+  .qsection { padding: 24px 20px; }
+}

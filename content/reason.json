@@ -1,0 +1,41 @@
+{
+ "examples": [
+  {
+   "topic": "Arrest and detention",
+   "situation": "I was arrested and not told why.",
+   "article": "22",
+   "ready": false
+  },
+  {
+   "topic": "Life and livelihood",
+   "situation": "The municipality demolished my pavement shop without notice.",
+   "article": "21",
+   "ready": true,
+   "example": "livelihood"
+  },
+  {
+   "topic": "Privacy",
+   "situation": "A government app demands my data with no law behind it.",
+   "article": "21",
+   "ready": false
+  },
+  {
+   "topic": "Education",
+   "situation": "A school refuses my eight-year-old a free seat.",
+   "article": "21A",
+   "ready": false
+  },
+  {
+   "topic": "Equality at work",
+   "situation": "A public employer rejected me because of where I was born.",
+   "article": "16",
+   "ready": false
+  },
+  {
+   "topic": "Speech",
+   "situation": "My post was taken down on a government order.",
+   "article": "19",
+   "ready": false
+  }
+ ]
+}
