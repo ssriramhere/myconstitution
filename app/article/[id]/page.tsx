@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const a = allArticles.find((x) => x.id === id);
-  return { title: a ? `Article ${a.id}: ${a.title}` : "Article" };
+  return { title: a ? (a.title ? `Article ${a.id}: ${a.title}` : `Article ${a.id}`) : "Article" };
 }
 
 const box: React.CSSProperties = { borderBottom: "1px solid var(--rule)" };
@@ -31,15 +31,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
       <DraftBanner />
       <section className="section bordered">
         <div className="label">Article {id}</div>
-        <h1 style={{ margin: "10px 0 18px", fontSize: "clamp(32px, 5vw, 44px)", lineHeight: 1.15 }}>{ref.title}</h1>
+        <h1 style={{ margin: "10px 0 18px", fontSize: "clamp(32px, 5vw, 44px)", lineHeight: 1.15 }}>{ref.title || `Article ${id}`}</h1>
         {ref.status === "omitted" ? (
           <p className="lede">This article is no longer in the Constitution. {ref.note}.</p>
-        ) : d ? (
+        ) : d && d.text ? (
           <blockquote style={{ margin: 0, maxWidth: 860, padding: "18px 22px", borderLeft: "4px solid var(--copper)", background: "var(--paper-3)", fontSize: 20, lineHeight: 1.6 }}>
             &ldquo;{d.text}&rdquo;
           </blockquote>
         ) : (
-          <p className="lede">The text and analysis of this article are being prepared from the official 2026 edition.</p>
+          <p className="lede">The text of this article is being extracted from the official PDF of the Constitution.</p>
         )}
       </section>
 
@@ -57,7 +57,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
               </div>
             ))}
             <div className="label" style={{ color: "var(--ink-3)", fontSize: 11, marginTop: 14, paddingTop: 14, borderTop: "1px solid var(--rule)" }}>In the printed text</div>
-            {d.pages.map((p) => <Link key={p} href={`/read/page/${p}#art-${id}`} style={{ fontSize: 13 }}>Page {p} →</Link>)}
+            {d.pages.length > 0 ? d.pages.map((p) => <Link key={p} href={`/read/page/${p}#art-${id}`} style={{ fontSize: 13 }}>Page {p} →</Link>) : <span className="muted" style={{ fontSize: 13 }}>Page link comes with the official text.</span>}
           </nav>
 
           <div className="main" style={{ padding: 0 }}>

@@ -1,33 +1,4 @@
 {
  "blindRun": "pending",
- "findings": [
-  {
-   "id": "31c-kesavananda",
-   "article": "31C",
-   "class": "Bādhita",
-   "term": "badhita",
-   "devanagari": "बाधित",
-   "headline": "The Supreme Court struck down part of Article 31C in 1973. The official text still prints those words.",
-   "printed": "…no law containing a declaration that it is for giving effect to such policy shall be called in question in any court…",
-   "law": "Kesavananda Bharati (1973) held these words invalid. Courts can examine such laws.",
-   "why": "Only italics and a footnote mark them. A reader who misses the footnote is misled.",
-   "fix": "The next official edition should mark them as struck down.",
-   "source": "Official 2026 edition, Art. 31C and its footnote",
-   "status": "draft"
-  },
-  {
-   "id": "31c-minerva",
-   "article": "31C",
-   "class": "Bādhita",
-   "term": "badhita",
-   "devanagari": "बाधित",
-   "headline": "A 1976 widening of Article 31C, held invalid in 1980, is still printed.",
-   "printed": "…all or any of the principles laid down in Part IV…",
-   "law": "Minerva Mills (1980) struck down the 42nd Amendment's change. Property Owners Association (2024) held that Article 31C, as upheld in Kesavananda Bharati, remains in force.",
-   "why": "The printed text protects far more laws than the operative text does.",
-   "fix": "Print the operative wording, or mark the struck words in the text itself.",
-   "source": "Official 2026 edition, Art. 31C footnote; Property Owners Association v. State of Maharashtra, 2024 INSC 835",
-   "status": "draft"
-  }
- ]
+ "findings": []
 }

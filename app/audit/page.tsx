@@ -20,7 +20,7 @@ export default function AuditPage() {
           printing; it is not a view on what the law should be.
         </p>
         <p className="sans" style={{ margin: 0, padding: "10px 14px", background: "#f2e7d8", color: "var(--copper-dark)", fontSize: 13 }}>
-          The blind audit of Part III is in progress. The findings below are drafts and will be replaced or confirmed by it.
+          The blind audit of Part III is in progress. Findings will appear here once it is run and frozen.
         </p>
       </section>
       <section className="section" style={{ paddingTop: 10 }}>

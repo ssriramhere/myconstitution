@@ -70,7 +70,7 @@ export default function ReadPage() {
             Articles {part.range}. Open any article for its text, its rule, and how courts have read it, or read the Part page by page as printed.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 10 }}>
-            <Link href={`/read/page/${pages[0].page}`} className="btn">Read Part III page by page →</Link>
+            {pages.length > 0 ? <Link href={`/read/page/${pages[0].page}`} className="btn">Read Part III page by page →</Link> : <span className="sans muted" style={{ fontSize: 13 }}>Page-by-page reading opens once the text is extracted from the official PDF.</span>}
             <Link href="/audit" className="btn btn-outline">Findings in this Part</Link>
           </div>
           {part.groups.map((g) => (
@@ -82,7 +82,7 @@ export default function ReadPage() {
                 const inner = (
                   <>
                     <span style={{ color: omitted ? undefined : "var(--navy)", fontWeight: omitted ? 400 : 600 }}>{a.id}</span>
-                    <span>{a.title}</span>
+                    <span>{a.title || "Heading to come from the official text"}</span>
                     <span className="sans" style={{ fontSize: 12 }}>
                       {omitted ? "Omitted" : n > 0 ? <span style={{ padding: "2px 8px", background: "#f2e7d8", color: "var(--copper-dark)" }}>{n} finding{n > 1 ? "s" : ""}</span> : null}
                     </span>
