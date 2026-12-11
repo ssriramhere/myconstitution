@@ -1,6 +1,6 @@
-# Saṃvid
+# My Constitution
 
-Indian reasoning for the Indian Constitution. A civic site that lets any citizen read, understand and reason about the Constitution of India with Nyāya and Mīmāṃsā.
+Indian reasoning for the Indian Constitution. https://myconstitution.app A civic site that lets any citizen read, understand and reason about the Constitution of India with Nyāya and Mīmāṃsā.
 
 Phase 1: Part III (Fundamental Rights), English.
 

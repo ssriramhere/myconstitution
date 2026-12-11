@@ -19,7 +19,7 @@ export default function OntologyPage() {
       <section className="section" style={{ paddingBottom: 20 }}>
         <h1 style={{ margin: "0 0 10px", fontSize: 40 }}>The ontology</h1>
         <p className="lede" style={{ margin: "0 0 14px" }}>
-          Every Sanskrit term used on Saṃvid: what it meant in its tradition, what it does here, and how safely it carries over.
+          Every Sanskrit term used on this site: what it meant in its tradition, what it does here, and how safely it carries over.
         </p>
         <div className="sans" style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center", fontSize: 12 }}>
           {Object.entries(GRADE).map(([g, [bg, fg]]) => <span key={g} style={{ padding: "4px 10px", background: bg, color: fg }}>{g}</span>)}
@@ -47,7 +47,7 @@ export default function OntologyPage() {
               <h2 style={{ margin: "6px 0 4px", fontSize: 28 }}>{l.name}</h2>
               <p className="sans" style={{ margin: "0 0 10px", fontSize: 14, color: "var(--ink-2)" }}>{l.question}</p>
               <div className="sans hide-sm" style={{ display: "grid", gridTemplateColumns: COLS, gap: 18, padding: "8px 0", borderBottom: "2px solid var(--ink)", fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--ink-3)" }}>
-                <span>Term · source</span><span>Classical sense</span><span>On Saṃvid</span><span>Transfer</span>
+                <span>Term · source</span><span>Classical sense</span><span>On this site</span><span>Transfer</span>
               </div>
               {l.terms.map((t) => (
                 <div key={t.slug} id={t.slug} style={{ scrollMarginTop: 20 }}>

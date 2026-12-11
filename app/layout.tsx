@@ -4,7 +4,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: { default: "Saṃvid · Indian reasoning for the Indian Constitution", template: "%s · Saṃvid" },
+  metadataBase: new URL("https://myconstitution.app"),
+  title: { default: "My Constitution · Indian reasoning for the Indian Constitution", template: "%s · My Constitution" },
   description:
     "Read, understand and reason about the Constitution of India with Nyāya and Mīmāṃsā. Sourced, neutral, open.",
 };

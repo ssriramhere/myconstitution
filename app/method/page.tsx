@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Method" };
 const QUESTIONS = [
   ["What does it say?", "The text as printed and as the law stands, settled by the official text and the courts.", "var(--navy)"],
   ["Is the reasoning consistent?", "Rule frames, defects and graded readings, settled by the method, shown step by step.", "var(--navy)"],
-  ["What ought it to say?", "Each side at its strongest. Saṃvid takes no position.", "var(--copper)"],
+  ["What ought it to say?", "Each side at its strongest. This site takes no position.", "var(--copper)"],
 ];
 
 export default function MethodPage() {
@@ -16,7 +16,7 @@ export default function MethodPage() {
     <>
       <Crumb>Method</Crumb>
       <section className="section" style={{ maxWidth: 948 }}>
-        <h1 style={{ margin: "0 0 12px", fontSize: 40 }}>How Saṃvid reads the Constitution</h1>
+        <h1 style={{ margin: "0 0 12px", fontSize: 40 }}>How My Constitution reads the Constitution</h1>
         <p className="lede" style={{ margin: 0, fontSize: 18 }}>
           Two classical Indian traditions of reasoning, applied with their sources shown. Nyāya, with its method of testing
           (tarka), checks whether an argument from the text holds. Mīmāṃsā, built to interpret authoritative texts, reads

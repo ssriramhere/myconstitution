@@ -138,7 +138,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
               <section id="ought" className="qsection" style={{ ...box, borderBottom: 0 }}>
                 <div className="label" style={{ letterSpacing: "0.2em" }}>3 · What ought it to say?</div>
                 <h2 style={{ margin: "8px 0 6px", fontSize: 26 }}>{d.debate.question}</h2>
-                <p className="sans muted" style={{ margin: "0 0 18px", fontSize: 14 }}>Vāda: each side stated at its strongest. Saṃvid takes no position.</p>
+                <p className="sans muted" style={{ margin: "0 0 18px", fontSize: 14 }}>Vāda: each side stated at its strongest. This site takes no position.</p>
                 <div className="grid-auto">
                   <div style={{ borderTop: "3px solid var(--navy)", paddingTop: 12 }}>
                     <div className="sans" style={{ fontSize: 12, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--navy)" }}>Pūrvapakṣa · for</div>

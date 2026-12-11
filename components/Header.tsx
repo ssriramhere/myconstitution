@@ -15,11 +15,8 @@ export default function Header() {
     <>
       <div className="tricolour" aria-hidden="true" />
       <header className="site-header">
-        <Link href="/" className="brand" aria-label="Saṃvid home">
-          <span>
-            <span className="brand-name">SAṂVID</span>
-            <span className="brand-deva" lang="sa">संविद्</span>
-          </span>
+        <Link href="/" className="brand" aria-label="My Constitution home">
+          <span className="brand-name">My Constitution</span>
           <span className="brand-tag">Indian reasoning for the Indian Constitution</span>
         </Link>
         <nav className="nav" aria-label="Main">

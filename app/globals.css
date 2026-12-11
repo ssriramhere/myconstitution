@@ -28,7 +28,7 @@ h1, h2, h3 { font-weight: 400; }
 
 .site-header { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 18px 48px; border-bottom: 1px solid var(--rule); }
 .brand { display: flex; flex-direction: column; gap: 4px; text-decoration: none; }
-.brand-name { font-size: 24px; font-weight: 700; letter-spacing: 0.1em; color: var(--navy); }
+.brand-name { font-size: 24px; font-weight: 700; letter-spacing: 0.02em; color: var(--navy); }
 .brand-deva { font-family: var(--deva); font-size: 22px; color: var(--copper); margin-left: 8px; }
 .brand-tag { font-family: var(--sans); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #3e3a31; }
 .nav { display: flex; flex-wrap: wrap; gap: 28px; font-family: var(--sans); font-size: 14px; }
