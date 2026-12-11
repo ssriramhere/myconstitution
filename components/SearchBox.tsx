@@ -2,12 +2,8 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
-const IDS = new Set([
-  "12","13","14","15","16","17","18","19","20","21","21A","22","23","24","25","26","27","28","29","30",
-  "31","31A","31B","31C","31D","32","32A","33","34","35",
-]);
-
-export default function SearchBox() {
+export default function SearchBox({ ids }: { ids: string[] }) {
+  const IDS = new Set(ids);
   const router = useRouter();
   const [q, setQ] = useState("");
   const [error, setError] = useState("");
@@ -18,11 +14,11 @@ export default function SearchBox() {
       setError("Type an article number or a question.");
       return;
     }
-    const m = text.match(/^(?:art(?:icle)?\.?\s*)?(\d{1,3}[A-Z]?)$/i);
+    const m = text.match(/^(?:art(?:icle)?\.?\s*)?(\d{1,3}[A-Z]{0,3})$/i);
     if (m) {
       const id = m[1].toUpperCase();
       if (IDS.has(id)) return router.push(`/article/${id}`);
-      setError(`Article ${id} is outside Part III, which is all that Phase 1 covers.`);
+      setError(`There is no Article ${id} in the Constitution.`);
       return;
     }
     router.push("/reason");

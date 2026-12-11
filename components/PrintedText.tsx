@@ -1,4 +1,6 @@
-import { printedSource, type PrintedArticle } from "@/lib/content";
+import { printedSource, type PrintedFootnote } from "@/lib/content";
+
+export type Printable = { body: string[]; indent: number[]; italicSpans: string[]; footnotes: PrintedFootnote[]; printedPages: (number | null)[] };
 
 // Renders an article as printed in the official edition. Footnote markers in the
 // extracted text look like [^PAGE.MARK]; they become superscripts linked to the notes.
@@ -39,20 +41,29 @@ function withMarkers(text: string, order: Map<string, number>, italics: string[]
   return out;
 }
 
-export default function PrintedText({ a }: { a: PrintedArticle }) {
+export default function PrintedText({ a, quote = true }: { a: Printable; quote?: boolean }) {
   const order = new Map(a.footnotes.map((f, i) => [f.ref, i + 1]));
-  const pages = a.printedPages.length > 1 ? `pages ${a.printedPages[0]}–${a.printedPages[a.printedPages.length - 1]}` : `page ${a.printedPages[0]}`;
+  const pp = a.printedPages.filter((p): p is number => p !== null);
+  const pages = pp.length > 1 ? `pages ${pp[0]}–${pp[pp.length - 1]}` : `page ${pp[0]}`;
   return (
     <div style={{ maxWidth: 860 }}>
-      <blockquote style={{ margin: 0, padding: "18px 22px", borderLeft: "4px solid var(--copper)", background: "var(--paper-3)", fontSize: 18, lineHeight: 1.6 }}>
-        {a.body.map((p, i) => (
-          <p key={i} style={{ margin: i ? "10px 0 0" : 0, paddingLeft: (a.indent[i] ?? 0) * 22 }}>
-            {withMarkers(p, order, a.italicSpans)}
-          </p>
-        ))}
+      <blockquote style={quote ? { margin: 0, padding: "18px 22px", borderLeft: "4px solid var(--copper)", background: "var(--paper-3)", fontSize: 18, lineHeight: 1.6 } : { margin: 0, fontSize: 17, lineHeight: 1.65 }}>
+        {a.body.map((p, i) =>
+          p.includes(" | ") ? (
+            <div key={i} style={{ display: "grid", gridTemplateColumns: "minmax(140px, 1fr) 3fr", gap: 18, padding: "8px 0", borderBottom: "1px solid var(--rule-2)" }}>
+              {p.split(" | ").slice(0, 2).map((cell, ci) => (
+                <div key={ci}>{withMarkers(cell, order, a.italicSpans)}</div>
+              ))}
+            </div>
+          ) : (
+            <p key={i} style={{ margin: i ? "10px 0 0" : 0, paddingLeft: (a.indent[i] ?? 0) * 22 }}>
+              {withMarkers(p, order, a.italicSpans)}
+            </p>
+          )
+        )}
       </blockquote>
       <div className="sans muted" style={{ fontSize: 12, margin: "8px 0 0" }}>
-        As printed in {printedSource.title}, {pages}. Square brackets and notes are the edition&apos;s own.
+        As printed in {printedSource.title}{pp.length ? `, ${pages}` : ""}. Square brackets and notes are the edition&apos;s own.
       </div>
       {a.footnotes.length > 0 && (
         <ol className="sans" style={{ margin: "12px 0 0", paddingLeft: 20, fontSize: 13, lineHeight: 1.5, color: "var(--ink-2)" }}>

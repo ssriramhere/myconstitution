@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Crumb from "@/components/Crumb";
 import DraftBanner from "@/components/DraftBanner";
 import TermLink from "@/components/TermLink";
-import { allArticles, articleDetail, groupOf, findings, printedArticle } from "@/lib/content";
+import { allArticles, articleDetail, groupOf, partOf, findings, printedArticle } from "@/lib/content";
 import PrintedText from "@/components/PrintedText";
 
 export function generateStaticParams() {
@@ -29,7 +29,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
 
   return (
     <>
-      <Crumb>Part III · Fundamental Rights · {groupOf(id)} · Article {id}</Crumb>
+      <Crumb>
+        <Link href={`/read/part/${partOf(id)?.id.toLowerCase()}`} style={{ color: "inherit" }}>Part {partOf(id)?.id} · {partOf(id)?.name}</Link>
+        {groupOf(id) ? ` · ${groupOf(id)}` : ""} · Article {id}
+      </Crumb>
       <DraftBanner />
       <section className="section bordered">
         <div className="label">Article {id}</div>
@@ -57,7 +60,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
               </div>
             ))}
             <div className="label" style={{ color: "var(--ink-3)", fontSize: 11, marginTop: 14, paddingTop: 14, borderTop: "1px solid var(--rule)" }}>In the printed text</div>
-            {d.pages.length > 0 ? d.pages.map((p) => <Link key={p} href={`/read/page/${p}#art-${id}`} style={{ fontSize: 13 }}>Page {p} →</Link>) : <span className="muted" style={{ fontSize: 13 }}>Page link comes with the official text.</span>}
+            <span className="muted" style={{ fontSize: 13 }}>Printed page {pa?.printedPages.filter(Boolean).join(", ")}</span>
           </nav>
 
           <div className="main" style={{ padding: 0 }}>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { findings } from "@/lib/content";
+import { findings, articleIds } from "@/lib/content";
 import SearchBox from "@/components/SearchBox";
 
 const FOUNDATIONS = [
@@ -31,7 +31,7 @@ export default function Home() {
             Every article as a rule you can follow: who it covers, when it applies, what follows. Reasoned with Nyāya, ranked
             with Mīmāṃsā, debated in the way of Vāda.
           </p>
-          <SearchBox />
+          <SearchBox ids={articleIds} />
           <div className="sans muted" style={{ fontSize: 13 }}>
             <Link href="/article/21">Article 21</Link> · <Link href="/article/14">Article 14</Link> ·{" "}
             <Link href="/article/31C">Article 31C</Link> · <Link href="/article/32">Article 32</Link>

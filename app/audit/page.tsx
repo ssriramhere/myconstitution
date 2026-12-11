@@ -4,23 +4,23 @@ import Crumb from "@/components/Crumb";
 import TermLink from "@/components/TermLink";
 import { findings } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Audit: findings in Part III" };
+export const metadata: Metadata = { title: "Audit: findings in the printed text" };
 
 const COLS = "90px 170px minmax(0,1fr) 110px";
 
 export default function AuditPage() {
   return (
     <>
-      <Crumb>Audit · Part III</Crumb>
+      <Crumb>Audit</Crumb>
       <section className="section" style={{ paddingBottom: 10 }}>
         <h1 style={{ margin: "0 0 10px", fontSize: 40 }}>What is wrong with the printed text</h1>
         <p className="lede" style={{ margin: "0 0 12px" }}>
-          Defects found in the official 2026 edition of Part III, each classified by Nyāya&apos;s catalogue of faulty reasons
+          Defects found in the official 2026 edition of the Constitution, each classified by Nyāya&apos;s catalogue of faulty reasons
           (<TermLink slug="asrayasiddha">hetvābhāsa</TermLink>) and tied to its source. A finding is a fault in the text or its
           printing; it is not a view on what the law should be.
         </p>
         <p className="sans" style={{ margin: 0, padding: "10px 14px", background: "#f2e7d8", color: "var(--copper-dark)", fontSize: 13 }}>
-          The blind audit of Part III is in progress. Findings will appear here once it is run and frozen.
+          The blind audit is in progress. Findings will appear here once it is run and frozen.
         </p>
       </section>
       <section className="section" style={{ paddingTop: 10 }}>
