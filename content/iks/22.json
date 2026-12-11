@@ -1,0 +1,31 @@
+{
+  "reviewed": false,
+  "status": [
+    { "label": "In force", "term": null, "tone": "ok" },
+    { "label": "New clause (4), 1978: enacted, never brought into force", "term": "pragabhava", "tone": "pending" }
+  ],
+  "notes": {
+    "0": { "kind": "Prohibition", "term": "nisedha", "role": "General rule", "binds": "Arresting authority", "protects": "Anyone arrested" },
+    "1": { "kind": "Injunction + prohibition", "term": "apurva-vidhi", "role": "General rule", "binds": "Arresting authority", "protects": "Anyone arrested" },
+    "2": { "kind": "Carve-out", "term": "utsarga-apavada", "role": "Exception to (1) and (2)" },
+    "5": { "kind": "Prohibition with two exits", "term": "nisedha", "role": "General rule for preventive detention", "binds": "The legislature", "protects": "Anyone in preventive detention", "pending": true },
+    "6": { "kind": "Exit (a)", "term": "vikalpa", "role": "Option, joined to (b) by “or”" },
+    "7": { "kind": "Proviso", "term": "utsarga-apavada", "role": "Limits exit (a)" },
+    "8": { "kind": "Exit (b)", "term": "vikalpa", "role": "Option; depends on (7)" },
+    "9": { "kind": "Injunction", "term": "apurva-vidhi", "role": "General rule", "binds": "Detaining authority", "protects": "The detainee" },
+    "10": { "kind": "Carve-out", "term": "utsarga-apavada", "role": "Exception to (5)" },
+    "11": { "kind": "Permission", "term": null, "role": "Enables (4)(b) and the proviso to (4)(a)", "binds": "—", "protects": "—" }
+  },
+  "audit": {
+    "rulesTested": 9,
+    "findings": 0,
+    "checks": [
+      { "rule": "C1", "term": "asrayasiddha", "name": "Reference to what is not there", "result": "All 7 cross-references resolve, in the text now and as it would read after 1978." },
+      { "rule": "C4", "term": "satpratipaksa", "name": "Equal and opposite reason", "result": "Exits (a) and (b) of clause (4) are an option the text gives (“or”), not a conflict." },
+      { "rule": "C7", "term": "anyonyasraya", "name": "Faulty dependence", "result": "(4)(b) depends on (7); (7)(a) only names what it may switch off. No loop." },
+      { "rule": "C8", "term": null, "name": "Incomplete sentence (ākāṅkṣā)", "result": "Each open dash, in (3) and (7), is answered by its sub-clauses." },
+      { "rule": "C3", "term": "badhita", "name": "Contradicted by a court", "result": "Not tested: needs a cited judgment." }
+    ],
+    "editorial": "Two of the edition’s notes (*** and ****) cite the same “s. 3(b)(iii)” of the 44th Amendment Act for two different changes. To be checked against the Act."
+  }
+}

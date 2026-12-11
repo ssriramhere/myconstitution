@@ -6,6 +6,9 @@ import DraftBanner from "@/components/DraftBanner";
 import TermLink from "@/components/TermLink";
 import { allArticles, articleDetail, groupOf, partOf, findings, printedArticle } from "@/lib/content";
 import PrintedText from "@/components/PrintedText";
+import { IksStatus, IksAudit, SideNote } from "@/components/IksReading";
+import { iksFor } from "@/lib/iks";
+import ReadingSwitch from "@/components/ReadingSwitch";
 
 export function generateStaticParams() {
   return allArticles.map((a) => ({ id: a.id }));
@@ -26,6 +29,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
   const d = articleDetail(id);
   const pa = printedArticle(id);
   const own = findings.filter((f) => f.article === id);
+  const iks = iksFor(id);
 
   return (
     <>
@@ -37,10 +41,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
       <section className="section bordered">
         <div className="label">Article {id}</div>
         <h1 style={{ margin: "10px 0 18px", fontSize: "clamp(32px, 5vw, 44px)", lineHeight: 1.15 }}>{ref.title || `Article ${id}`}</h1>
+        {iks && <IksStatus iks={iks} />}
         {ref.status === "omitted" ? (
           <p className="lede">This article is no longer in the Constitution. {ref.note}.</p>
         ) : pa ? (
-          <PrintedText a={pa} />
+          <>
+            {iks ? (
+              <ReadingSwitch>
+                <PrintedText a={pa} side={(i) => <SideNote n={iks.notes[String(i)]} />} />
+              </ReadingSwitch>
+            ) : (
+              <PrintedText a={pa} />
+            )}
+            {iks && (
+              <>
+                <h2 style={{ margin: "34px 0 10px", fontSize: 26 }}>Audit</h2>
+                <IksAudit iks={iks} />
+              </>
+            )}
+          </>
         ) : (
           <p className="lede">The text of this article is being extracted from the official PDF of the Constitution.</p>
         )}

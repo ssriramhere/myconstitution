@@ -41,12 +41,12 @@ function withMarkers(text: string, order: Map<string, number>, italics: string[]
   return out;
 }
 
-export default function PrintedText({ a, quote = true }: { a: Printable; quote?: boolean }) {
+export default function PrintedText({ a, quote = true, side }: { a: Printable; quote?: boolean; side?: (i: number) => React.ReactNode }) {
   const order = new Map(a.footnotes.map((f, i) => [f.ref, i + 1]));
   const pp = a.printedPages.filter((p): p is number => p !== null);
   const pages = pp.length > 1 ? `pages ${pp[0]}–${pp[pp.length - 1]}` : `page ${pp[0]}`;
   return (
-    <div style={{ maxWidth: 860 }}>
+    <div style={{ maxWidth: side ? 1140 : 860 }}>
       <blockquote style={quote ? { margin: 0, padding: "18px 22px", borderLeft: "4px solid var(--copper)", background: "var(--paper-3)", fontSize: 18, lineHeight: 1.6 } : { margin: 0, fontSize: 17, lineHeight: 1.65 }}>
         {a.body.map((p, i) =>
           p.includes(" | ") ? (
@@ -54,6 +54,11 @@ export default function PrintedText({ a, quote = true }: { a: Printable; quote?:
               {p.split(" | ").slice(0, 2).map((cell, ci) => (
                 <div key={ci}>{withMarkers(cell, order, a.italicSpans)}</div>
               ))}
+            </div>
+          ) : side ? (
+            <div key={i} className="annot-row" style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr) 250px", gap: 26, padding: "8px 0", borderBottom: side(i) ? "1px solid rgba(0,0,0,0.06)" : "none" }}>
+              <p style={{ margin: 0, paddingLeft: (a.indent[i] ?? 0) * 22 }}>{withMarkers(p, order, a.italicSpans)}</p>
+              <div className="annot-note">{side(i)}</div>
             </div>
           ) : (
             <p key={i} style={{ margin: i ? "10px 0 0" : 0, paddingLeft: (a.indent[i] ?? 0) * 22 }}>

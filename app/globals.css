@@ -80,3 +80,10 @@ h1, h2, h3 { font-weight: 400; }
   .hide-sm { display: none; }
   .qsection { padding: 24px 20px; }
 }
+@media (max-width: 760px) {
+  .annot-row { grid-template-columns: minmax(0, 1fr) !important; gap: 6px !important; }
+  .audit-row { grid-template-columns: 40px minmax(0, 1fr) !important; }
+  .audit-row > span:last-child { grid-column: 2; }
+}
+.reading-off .annot-note { display: none; }
+.reading-off .annot-row { grid-template-columns: minmax(0, 1fr) !important; border-bottom: none !important; padding: 0 !important; margin-top: 10px; }
